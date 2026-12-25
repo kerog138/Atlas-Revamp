@@ -1,5 +1,5 @@
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Chris12089/atlasbss/main/script.lua"))()
 
-task.wait(30)
+task.wait(5)
 
 game.Players.LocalPlayer:Kick("Permantly Banned For Use Of Exploits To Appeal Please Join Discord "Discord.gg/bee" And Appeal There.")
